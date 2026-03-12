@@ -1,0 +1,23 @@
+[project]
+name = 'soilfi'
+description = 'A decentralized system for incentivizing sustainable soil management through blockchain technology, tokenization, and carbon credit marketplace.'
+authors = ['SoilFi Team <team@soilfi.org>']
+telemetry = true
+cache_dir = './.cache'
+requirements = []
+[contracts.soil-quality-token]
+path = 'contracts/soil-quality-token.clar'
+clarity_version = 3
+epoch = 'latest'
+[repl.analysis]
+passes = ['check_checker']
+
+[repl.analysis.check_checker]
+strict = false
+trusted_sender = false
+trusted_caller = false
+callee_filter = false
+
+[repl.remote_data]
+enabled = false
+api_url = 'https://api.hiro.so'
